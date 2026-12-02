@@ -1,0 +1,6 @@
+Task 6 -SSH Login
+1. SSH key pair generated on windows Git Bash.
+2. Public key added to Ubuntu authorized_keys.
+3. SSH connection established using private key.
+4. Password-free SSH login successful.
+5. Username: student
